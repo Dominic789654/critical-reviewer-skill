@@ -1,0 +1,17 @@
+theme: jekyll-theme-minimal
+title: Critical Reviewer Skill
+description: A rigorous, critical reviewing style guide for academic paper review
+baseurl: "/critical-reviewer-skill"
+url: "https://dominic789654.github.io"
+plugins:
+  - jekyll-relative-links
+  - jekyll-seo-tag
+relative_links:
+  enabled: true
+  collections: true
+include:
+  - README.md
+  - README.zh.md
+  - SKILL.md
+  - assets/
+  - examples/

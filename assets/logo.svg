@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- Background Circle -->
+  <circle cx="100" cy="100" r="95" fill="#1a1a2e"/>
+  
+  <!-- Outer Ring -->
+  <circle cx="100" cy="100" r="90" fill="none" stroke="#16213e" stroke-width="4"/>
+  
+  <!-- Magnifying Glass -->
+  <circle cx="85" cy="85" r="35" fill="none" stroke="#e94560" stroke-width="8"/>
+  <line x1="110" y1="110" x2="145" y2="145" stroke="#e94560" stroke-width="10" stroke-linecap="round"/>
+  
+  <!-- Document Lines (representing paper) -->
+  <rect x="115" y="45" width="40" height="50" rx="3" fill="#0f3460"/>
+  <line x1="122" y1="58" x2="148" y2="58" stroke="#eaeaea" stroke-width="3" stroke-linecap="round"/>
+  <line x1="122" y1="68" x2="148" y2="68" stroke="#eaeaea" stroke-width="3" stroke-linecap="round"/>
+  <line x1="122" y1="78" x2="140" y2="78" stroke="#eaeaea" stroke-width="3" stroke-linecap="round"/>
+  
+  <!-- Check Mark -->
+  <path d="M55 95 L72 112 L100 72" fill="none" stroke="#00d9ff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- Stars (representing quality/rating) -->
+  <polygon points="155,35 157,41 163,41 158,45 160,51 155,47 150,51 152,45 147,41 153,41" fill="#ffd700"/>
+  <polygon points="170,55 171,58 175,58 172,61 173,65 170,63 167,65 168,61 165,58 169,58" fill="#ffd700"/>
+</svg>
